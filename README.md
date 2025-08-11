@@ -10,7 +10,7 @@ editor_options:
     means of two independent Conway-Maxwell-Poisson (CMP) distributions
     with a common dispersion parameter.
 
-Description This package implements a statistical test designed for
+Description: This package implements a statistical test designed for
 situations where you have two independent random samples,
 \eqn{X_{11},X_{12},X_{13},...,X_{1n_1}} and
 \eqn{X_{21},X_{22},X_{23},...,X_{2n_2}}, drawn from
