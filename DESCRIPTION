@@ -1,0 +1,13 @@
+Package: cmptest
+Type: Package
+Title: Aysmptotic tests for comapring the means of two independent 
+    Conway-Maxwell-Poisson distributions
+Version: 0.1.0
+Author: Traison
+Maintainer: The package maintainer <t.traison@gmail.com>
+Description: Aysmptotic tests for comapring the means of two independent 
+    Conway-Maxwell-Poisson distributions with common dispersion parameter.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
