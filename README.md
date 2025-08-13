@@ -4,7 +4,7 @@
 
 ## Description
 
-This package implements a statistical test designed for situations where you have two independent random samples, X₁₁, X₁₂, X₁₃, \..., X₁ₙ₁ and X₂₁, X₂₂, X₂₃, \..., X₂ₙ₂, drawn from mCMP(μ₁, φ) and mCMP(μ₂, φ) distributions, respectively.
+This package implements a statistical test designed for situations where you have two independent random samples, X₁₁, X₁₂, X₁₃, \..., X₁ₙ₁ and X₂₁, X₂₂, X₂₃, \..., X₂ₙ₂, drawn from mCMP(μ₁,ν) and mCMP(μ₂,ν) distributions, respectively.
 
 The primary function addresses the hypothesis test:
 
@@ -28,7 +28,7 @@ Once installed, you can load the package and use the `cmptest()` function:
 # Load the package library(cmptest)  # Example 1: Basic usage # k1: Observed sum of sample 1 # k2: Observed sum of sample 2 # n1: Total observations in sample 1 # n2: Total observations in sample 2 # d: Specified difference between means (e.g., 0 for equality) # v: Common dispersion parameter result1 <- cmptest(k1 = 10, k2 = 5, n1 = 100, n2 = 80, d = 0, v = 1) print(result1)  # Example 2: With zero sums and a specified difference result2 <- cmptest(k1 = 0, k2 = 0, n1 = 50, n2 = 50, d = 0.1, v = 2) print(result2) 
 ```
 
-## Function Parameters 
+## Function Parameters
 
 -   `k1`: Observed sum of sample 1 (X₁)
 
