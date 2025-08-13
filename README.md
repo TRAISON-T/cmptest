@@ -12,7 +12,7 @@ The primary function addresses the hypothesis test:
 
 where d ≥ 0 represents a fixed difference between the means.
 
-## Installation
+## Installations
 
 You can install the development version of `cmptest` directly from GitHub using the `devtools` package:
 
